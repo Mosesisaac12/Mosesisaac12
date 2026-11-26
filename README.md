@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Mosesisaac12
-- 👀 I’m interested in Software development 
-- 🌱 I’m currently learning Git hub, Data Structures & Algorithms and Data Base Management System
+- 👀 I’m interested in AI engineering and Software development 
 - 💞️ I’m looking to collaborate on my future software projects.
 - 📫 You can text me on twitter my username:rodrick_isaac12
 
